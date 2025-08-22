@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto:wght@400;500;700&family=Sen:wght@400;800&display=swap');
+@import url(about.css);
+@import url(button.css);
+@import url(contact.css);
+@import url(header.css);
+@import url(home.css);
+@import url(logo.css);
+@import url(projects.css);
+@import url(submission.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 50px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+
+@media (max-width: 768px) { 
+    .section {
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 20px;
+    }
+    
+}

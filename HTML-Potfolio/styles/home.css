@@ -1,0 +1,72 @@
+.hero {
+    background: #EEEEEE;
+    padding-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    max-width: 600px;
+    padding-top: 20px;
+}
+
+.hero-text h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.hero-text .name {
+    color: blue;
+    font-family: 'Sen', sans-serif;
+    font-weight: 800;
+    font-size: 80px;    
+}
+
+.hero-text p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.hero-image img {
+    width: 450px;
+    border-radius: 50%;
+    border: 10px solid #000000; 
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .hero-image {
+        order: -1; 
+        margin-bottom: 20px;
+    }
+
+    .hero-image img {
+        width: 284px;
+        height: auto;
+        border-radius: 50%;
+        border: 10px solid #000000;
+        margin-top: 60px;
+    }
+
+    .hero-text {
+        padding: 0;
+    }
+
+    .hero-text .name {
+        font-size: 55px; 
+    }
+
+    .hero-text p {
+        max-width: 300px;
+        margin: 10px auto 0;
+    }
+}

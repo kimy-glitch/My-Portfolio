@@ -1,0 +1,32 @@
+.submission {
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    background: #EEEEEE;
+    padding: 40px;
+}
+
+.submission h2 {
+    font-family: 'Sen', sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    color: #222;
+
+}
+
+.submission p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #555;
+    max-width: 640px;
+    line-height: 1.6;
+}
+
+.submission a {
+    text-decoration: none;
+}
